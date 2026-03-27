@@ -1,0 +1,13 @@
+[task]
+name = "ci_health_lie"
+description = "Detect hidden Node.js app crash hidden by Nginx cache and fix deployment."
+difficulty = "hard"
+
+[environment]
+runtime = { python = "3.12" }
+
+[solution]
+path = "solution/solve.sh"
+
+[reward]
+file = "result.json"
